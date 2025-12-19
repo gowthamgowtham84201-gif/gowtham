@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <title>Page 2</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="index,follow">
+    <meta name="generator" content="GrapesJS Studio">
+  </head>
+  <style>
+html {
+  scroll-behavior: smooth;
+}
+
+.gjs-divider {
+  height: 3px;
+  width: 100%;
+  margin: 10px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.create-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+#ctr-poster {
+  padding: 20px;
+}
+
+#ctr-poster .poster-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+#ctr-poster .poster-hero {
+  position: relative;
+  height: 340px;
+  width: 100%;
+  overflow: hidden;
+}
+
+#ctr-poster .poster-hero img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+#ctr-poster .hero-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e0e0e0;
+  border-radius: 999px;
+  color: var(--gjs-t-color-secondary);
+  font-weight: 600;
+}
+
+#ctr-poster .hero-badge img {
+  width: 20px;
+  height: 20px;
+}
+
+#ctr-poster .poster-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#ctr-poster .poster-title {
+  margin: 0;
+}
+
+#ctr-poster .poster-sub {
+  color: #601843;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  opacity: 0.9;
+}
+
+#ctr-poster .details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 6px;
+}
+
+#ctr-poster .detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.3rem;
+  background: #fafafa;
+}
+
+#ctr-poster .detail-item img {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  color: var(--gjs-t-color-primary);
+}
+
+#ctr-poster .detail-item strong {
+  display: block;
+  color: var(--gjs-t-color-secondary);
+  margin-bottom: 2px;
+  font-weight: 700;
+}
+
+#ctr-poster .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+#ctr-poster .gjs-t-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  box-shadow: 0 4px 12px rgba(207, 84, 158, 0.25);
+}
+
+#ctr-poster .gjs-t-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(207, 84, 158, 0.3);
+  background-color: #b9227d;
+}
+
+#ctr-poster .gjs-t-button img {
+  width: 18px;
+  height: 18px;
+  filter: brightness(0) invert(1);
+}
+
+#ctr-poster .notes {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #601843;
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+#ctr-poster .notes img {
+  width: 18px;
+  height: 18px;
+  color: var(--gjs-t-color-accent);
+}
+
+#ctr-poster .divider {
+  height: 3px;
+  width: 100%;
+  margin: 10px 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+#itvku {
+  background-color: rgba(91, 25, 25, 0.38);
+  background-clip: padding-box;
+  background-image: url("https://cdn.grapesjs.com/workspaces/cmjcea3bp0b4a3s50bjcssgrz/assets/5bbab3f8-e3df-4fa8-b12d-9c010a83c626__sgfasfe.png");
+  background-position: 0px 0px;
+  background-size: 50px 50px;
+  background-repeat: repeat;
+  background-attachment: scroll;
+  background-origin: padding-box;
+}
+
+@media (max-width: 992px) {
+  #ctr-poster .poster-hero {
+    height: 300px;
+  }
+
+  #ctr-poster .details {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #ctr-poster .notes {
+    margin-left: 0;
+    order: 2;
+  }
+
+  #ctr-poster .cta-row {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  #ctr-poster {
+    padding: 16px;
+  }
+
+  #ctr-poster .poster-hero {
+    height: 240px;
+  }
+
+  #ctr-poster .poster-content {
+    padding: 16px;
+  }
+
+  #ctr-poster .details {
+    grid-template-columns: 1fr;
+  }
+
+  #ctr-poster .gjs-t-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  #ctr-poster .notes {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  #ctr-poster .hero-badge {
+    top: 12px;
+    left: 12px;
+  }
+}
+   </style>
+  <body id="iv4iq">
+    <div class="gjs-divider" id="ixvll"></div>
+    <section id="ctr-poster" aria-labelledby="ctr-title">
+      <div class="poster-wrap gjs-t-border" id="itvku">
+        <figure aria-label="Cricket tournament promotional banner" class="poster-hero" id="imczm">
+          <img src="https://app.grapesjs.com/api/assets/random-image?query=cricket%20stadium&amp;w=1600&amp;h=900" alt="Cricket stadium under lights with players on field" id="ixl17" />
+        </figure>
+        <div class="poster-content gjs-t-body" id="ir2hc">
+          <h2 id="ctr-title" class="gjs-t-h1 poster-title">Cricket Tournament Register</h2>
+          <div aria-label="Event key details" class="details" id="ia38f">
+            <article class="detail-item" id="i8kfg">
+              <div id="ijjd9">
+                <strong id="i2loo">Date</strong>
+                <span id="iy279">Sat–Sun, 20-21 2025 • Check-in 8:00 AM</span>
+              </div>
+            </article>
+            <article class="detail-item" id="iyho1">
+              <div id="ik45y">
+                <strong id="ih50r">Venue</strong>
+                <span id="ildss">Greenfield Sports Complex, Main Pitch A</span>
+              </div>
+            </article>
+            <article class="detail-item" id="iepc8">
+              <div id="ih9hf">
+                <strong id="irt75">Teams</strong>
+                <span id="ilqfi">7–11 players per team • Hard tennis ball format</span>
+              </div>
+            </article>
+          </div>
+          <div class="divider" id="i6krc"></div>
+          <div aria-label="Registration information" class="details" id="iftj2">
+            <article class="detail-item" id="il99g">
+              <div id="iyh57">
+                <strong id="iy1g8">How to Register</strong>
+                <span id="ia5kv">Fill the form and pay the entry fee to confirm your slot.</span>
+              </div>
+            </article>
+            <article class="detail-item" id="ipbv7">
+              <div id="immjs">
+                <strong id="imgra">Entry Fee</strong>
+                <span id="i1811">₹2,000 per team • Includes match balls and umpires</span>
+              </div>
+            </article>
+            <article class="detail-item" id="ift22">
+              <div id="i4wl4">
+                <strong id="i5d2z">Prizes</strong>
+                <span id="i6r5n">Champion Trophy • Medals • Player of the Tournament</span>
+              </div>
+            </article>
+          </div>
+          <div class="cta-row" id="iupug">
+            <a href="mailto:gowthamgowtham84201@gmail.com?subject=register" aria-label="Register your team now" id="i35o2" title="" class="gjs-t-button">
+              <img src="https://api.iconify.design/mdi:form-select.svg?color=currentColor&amp;width=18&amp;height=18" alt="Form icon" id="innum" />
+              Register Now
+            </a>
+            <a href="https://gowtham-4sds.onrender.com" aria-label="View tournament guidelines" id="i6gn9" target="_blank" class="gjs-t-link">View Guidelines</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+
+
+</html>
